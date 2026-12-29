@@ -1,6 +1,6 @@
 # Hi, I'm Varsha
 
-AI Developer intern at Olynk AI and B.Tech CSE student at BVRIT, Hyderabad (2024–2028). I build full-stack products with AI at the core.
+B.Tech CSE student at BVRIT, Hyderabad (2024–2028) and former AI Developer Intern at Olynk AI (Mar–May 2026). I build full-stack products with AI at the core.
 
 ## Projects
 
